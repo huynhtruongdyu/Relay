@@ -1,6 +1,5 @@
 ﻿namespace Relay.API.Persistence;
 
-public class Class1
-{
+public class Class1 {
 
 }
