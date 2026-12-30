@@ -197,6 +197,13 @@ csharp_preserve_single_line_blocks = true
 csharp_preserve_single_line_statements = true
 
 #### Naming styles ####
+
+# S6966: Awaitable method should be used
+dotnet_diagnostic.S6966.severity = silent
+
+# S2094: Classes should not be empty
+dotnet_diagnostic.S2094.severity = none
+
 [*.{cs,vb}]
 
 # Naming rules
@@ -387,3 +394,10 @@ dotnet_naming_style.s_camelcase.required_suffix =
 dotnet_naming_style.s_camelcase.word_separator = 
 dotnet_naming_style.s_camelcase.capitalization = camel_case
 
+#### Custom rules ####
+
+# S6966: Awaitable method should be used
+dotnet_diagnostic.S6966.severity = silent
+
+# S2094: Classes should not be empty
+dotnet_diagnostic.S2094.severity = none
