@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/API/">
+    <Project Path="src/api/Relay.API.Application/Relay.API.Application.csproj" Id="85046d1f-0398-465d-999b-e5584da9c196" />
+    <Project Path="src/api/Relay.API.Domain/Relay.API.Domain.csproj" Id="ff02ae11-b29a-4cb6-8b67-6c5374a32f9b" />
+    <Project Path="src/api/Relay.API.Infrastructure/Relay.API.Infrastructure.csproj" Id="d63e47de-174e-4cf1-bd63-36d0e19bd80b" />
+    <Project Path="src/api/Relay.API.Persistence/Relay.API.Persistence.csproj" Id="3b3b5c9e-8b11-4b28-8d9b-98fae1a3ff56" />
+    <Project Path="src/api/Relay.API.Shared/Relay.API.Shared.csproj" Id="51841ac8-88d9-476d-b6fb-93629b416125" />
+    <Project Path="src/api/Relay.API/Relay.API.csproj" Id="11f7b0c9-bafe-49e6-a938-401f4f5428ab" />
+  </Folder>
+</Solution>
