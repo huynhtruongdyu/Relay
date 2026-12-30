@@ -1,9 +1,14 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 
 namespace Relay.API.Controllers.Base;
 
-[Route("pub/api/[controller]")]
 [ApiController]
+[Route("pub/api/v{version:apiVersion}/[controller]")]
 public abstract class PublicApiController : ControllerBase {
+}
+
+[ApiController]
+[Route("pub/api/v{version:apiVersion}/[controller]")]
+public abstract class PublicApiV2Controller : ControllerBase
+{
 }

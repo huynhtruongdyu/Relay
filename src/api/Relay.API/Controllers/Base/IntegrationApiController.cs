@@ -1,9 +1,11 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Asp.Versioning;
+
 using Microsoft.AspNetCore.Mvc;
 
 namespace Relay.API.Controllers.Base;
 
-[Route("itg/api/[controller]")]
 [ApiController]
-public class IntegrationApiController : ControllerBase {
+[ApiVersion("1.0")]
+[Route("itg/api/v{version:apiVersion}/[controller]")]
+public abstract class IntegrationApiController : ControllerBase {
 }
